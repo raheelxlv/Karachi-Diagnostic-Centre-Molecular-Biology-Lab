@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karachi Diagnostic Centre & Molecular Biology Lab | KDC</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        html { scroll-behavior: smooth; }
+        .hero-bg { background: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.8)), url('https://images.unsplash.com/photo-1581093458791-9f3c3250bb8b?auto=format&fit=crop&q=80'); background-size: cover; background-position: center; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <a href="https://wa.me/923149679637" class="fixed bottom-6 right-6 z-[100] bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:scale-110 transition-transform">
+        <i class="fab fa-whatsapp text-3xl"></i>
+    </a>
+
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="bg-blue-600 p-2 rounded-lg"><i class="fas fa-microscope text-white text-xl"></i></div>
+                <div>
+                    <h1 class="font-bold text-xl leading-none text-blue-900">KDC LAB</h1>
+                    <p class="text-[10px] uppercase tracking-widest font-semibold text-slate-500">Molecular Biology Lab</p>
+                </div>
+            </div>
+            <nav class="hidden md:flex gap-8 font-medium">
+                <a href="#services" class="hover:text-blue-600 transition">Tests</a>
+                <a href="#welfare" class="text-emerald-600 hover:text-emerald-700 transition">Welfare</a>
+                <a href="#booking" class="hover:text-blue-600 transition">Book Home Visit</a>
+            </nav>
+            <a href="#portal" class="bg-blue-900 text-white px-5 py-2 rounded-full text-sm font-bold shadow-lg shadow-blue-200">Patient Portal</a>
+        </div>
+    </header>
+
+    <section class="hero-bg py-24 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <span class="bg-blue-600/30 border border-blue-400 text-blue-200 px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest">Kala Board, Karachi</span>
+            <h2 class="text-4xl md:text-6xl font-extrabold mt-6 mb-4">Accurate Results.<br>Faster Recovery.</h2>
+            <p class="text-lg text-slate-300 mb-10 max-w-2xl mx-auto">Providing advanced diagnostic services and molecular biology testing for over 50 years. ISO Certified Laboratory.</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#booking" class="bg-blue-600 hover:bg-blue-500 px-8 py-4 rounded-xl font-bold transition">Request Home Sampling</a>
+                <a href="tel:+923149679637" class="bg-white/10 hover:bg-white/20 border border-white/30 px-8 py-4 rounded-xl font-bold backdrop-blur-sm transition">Call Lab: 0314-9679637</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="welfare" class="py-20 bg-emerald-50 border-y border-emerald-100">
+        <div class="container mx-auto px-4 text-center">
+            <h3 class="text-3xl font-bold text-slate-800 mb-4">Welfare & Social Responsibility</h3>
+            <p class="text-slate-600 mb-12 max-w-2xl mx-auto">We are committed to serving the people of Karachi. We offer special discounts and free testing services for those in need.</p>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-emerald-100">
+                    <i class="fas fa-hand-holding-heart text-3xl text-emerald-500 mb-4"></i>
+                    <h4 class="font-bold mb-2">Zakat Eligible</h4>
+                    <p class="text-sm text-slate-500">Full testing support for Zakat-eligible patients with valid documentation.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-emerald-100">
+                    <i class="fas fa-users text-3xl text-emerald-500 mb-4"></i>
+                    <h4 class="font-bold mb-2">Community Camps</h4>
+                    <p class="text-sm text-slate-500">Regular free Blood Sugar and BP checkup camps at Kala Board.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-emerald-100">
+                    <i class="fas fa-percent text-3xl text-emerald-500 mb-4"></i>
+                    <h4 class="font-bold mb-2">Senior Discounts</h4>
+                    <p class="text-sm text-slate-500">Flat 25% discount for senior citizens (above 60 years) on all pathology tests.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking" class="py-20 container mx-auto px-4">
+        <div class="bg-white rounded-3xl shadow-2xl overflow-hidden grid lg:grid-cols-2">
+            <div class="p-10 lg:p-16">
+                <h3 class="text-3xl font-bold text-blue-900 mb-4">Book a Test</h3>
+                <p class="text-slate-500 mb-8">Fill out the form below, and our team will contact you for home sample collection.</p>
+                
+                <form name="appointments" method="POST" data-netlify="true" class="space-y-4">
+                    <input type="hidden" name="form-name" value="appointments" />
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <input type="text" name="name" placeholder="Full Name" required class="w-full p-4 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none">
+                        <input type="tel" name="phone" placeholder="Phone Number" required class="w-full p-4 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none">
+                    </div>
+                    <input type="text" name="address" placeholder="Home Address (Area/Street)" class="w-full p-4 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none">
+                    <select name="test-type" class="w-full p-4 bg-slate-50 border border-slate-200 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none">
+                        <option>General Blood Test</option>
+                        <option>PCR / Molecular Test</option>
+                        <option>Diabetes Profile</option>
+                        <option>Thyroid Test</option>
+                    </select>
+                    <button type="submit" class="w-full bg-blue-600 text-white font-bold py-4 rounded-xl shadow-lg shadow-blue-200 hover:bg-blue-700 transition">Confirm Booking</button>
+                </form>
+            </div>
+            <div class="bg-blue-900 p-10 lg:p-16 text-white flex flex-col justify-center">
+                <h4 class="text-2xl font-bold mb-6">Contact Details</h4>
+                <div class="space-y-6">
+                    <div class="flex gap-4">
+                        <i class="fas fa-map-marker-alt text-blue-400 mt-1"></i>
+                        <p>Darakshan Appartment Malir, Kala Board, Karachi, 75950</p>
+                    </div>
+                    <div class="flex gap-4">
+                        <i class="fas fa-phone-alt text-blue-400 mt-1"></i>
+                        <p>+92 314 9679637</p>
+                    </div>
+                    <div class="flex gap-4">
+                        <i class="fas fa-clock text-blue-400 mt-1"></i>
+                        <p>Open 24 Hours (7 Days a Week)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 text-slate-400 py-12 px-4">
+        <div class="container mx-auto text-center">
+            <div class="flex justify-center items-center gap-3 mb-6">
+                <div class="bg-blue-600 p-2 rounded-lg text-white"><i class="fas fa-microscope"></i></div>
+                <span class="text-white font-bold text-xl uppercase tracking-tighter">KDC Lab Karachi</span>
+            </div>
+            <p class="text-sm mb-8">Serving the community with integrity for over five decades.</p>
+            <div class="flex justify-center gap-6 mb-8 text-xl">
+                <a href="#" class="hover:text-white transition"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="hover:text-white transition"><i class="fab fa-instagram"></i></a>
+            </div>
+            <p class="text-xs border-t border-slate-800 pt-8">© 2024 Karachi Diagnostic Centre & Molecular Biology Lab. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
